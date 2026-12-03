@@ -98,7 +98,12 @@ export function isRunningInIframe(): boolean {
 }
 
 export function getRedirectUri(): string {
-  return `${window.location.origin}/auth/callback`;
+  const rawBase =
+    (typeof import.meta !== 'undefined' &&
+      (import.meta as { env?: { BASE_URL?: string } }).env?.BASE_URL) ||
+    '/';
+  const normalizedBase = rawBase.endsWith('/') ? rawBase : `${rawBase}/`;
+  return `${window.location.origin}${normalizedBase}auth/callback`;
 }
 
 export function validateSpotifyClientId(clientId: string): boolean {
