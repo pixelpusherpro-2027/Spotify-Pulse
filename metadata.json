@@ -1,0 +1,6 @@
+{
+  "name": "Cadence Audit — Spotify Telemetry & Behavioral Analytics",
+  "description": "Client-side statistical and business-intelligence suite for auditing Spotify listening behavior via OAuth 2.0 PKCE and Extended Streaming History JSON.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
